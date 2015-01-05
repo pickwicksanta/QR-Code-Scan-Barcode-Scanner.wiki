@@ -6,7 +6,7 @@ Once when you want to share a bookmark with a friend, this app will encode the U
 Why the app requests this permission is to share contacts between friends. If you decide to transfer a contact information to your friends, you can use the app to encode the information into a QR image, and your friend could scan it by phones. Then he or she could add the contact information to their contact list, so this app need the permission.
 
 ### android.permission.WRITE_EXTERNAL_STORAGE
-Perhaps you have generated or read many QR code many times. To avoid no to miss this information,this history data must be written to pysical storage of the device as CSV file. By doing this, it helps you to retrival the   reading or generating history. This is the only purpose to use it.
+Perhaps you have generated or read many QR code many times. To avoid to miss this information,this history data must be written to pysical storage of the device as CSV file. By doing this, it helps you to retrival the   reading or generating history. This is the only purpose to use it.
 
 
 ## Privacy Terms
